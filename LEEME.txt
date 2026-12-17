@@ -1,0 +1,24 @@
+INVITACIÓN DIGITAL — XV AÑOS DE ROXANA CHACMANI CAMACHO
+
+Proyecto profesional responsive creado con HTML, CSS y JavaScript Canvas.
+
+CÓMO ABRIR
+1. Descomprime el archivo ZIP.
+2. Abre index.html en un navegador moderno.
+3. Para compartir por internet, publica la carpeta completa en un hosting estático.
+
+ESTRUCTURA
+- index.html: contenido de la invitación.
+- css/styles.css: diseño visual adaptable.
+- js/app.js: fuegos artificiales, destellos y animación Canvas.
+
+DATOS INCLUIDOS
+Nombre: Roxana Chacmani Camacho
+Fecha: 18 de abril de 2027
+Hora: 8:00 p. m.
+Lugar: Centro de Convenciones Casa Blanca
+Dirección indicada: Avenida Aeropuerto
+
+PERSONALIZACIÓN
+El enlace "Cómo llegar" abre una búsqueda de referencia en Google Maps con el nombre y dirección proporcionados. Verifica el pin correcto y reemplaza el enlace si fuera necesario antes de distribuir la invitación.
+Las fuentes decorativas se cargan desde Google Fonts; para verlas se requiere conexión a internet. El resto del diseño y las animaciones funciona localmente.
